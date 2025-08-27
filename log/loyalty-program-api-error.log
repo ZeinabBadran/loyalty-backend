@@ -1,0 +1,72 @@
+2025-08-27 14:26:57.339
+            ERROR 18240 [nio-8085-exec-5]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/me.
+2025-08-27 14:26:57.369
+            ERROR 18240 [io-8085-exec-10]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/me.
+2025-08-27 14:32:03.006
+            ERROR 18240 [nio-8085-exec-4]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/me.
+2025-08-27 14:32:03.021
+            ERROR 18240 [nio-8085-exec-1]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/me.
+2025-08-27 14:32:46.542
+            ERROR 18240 [nio-8085-exec-8]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/me.
+2025-08-27 14:32:46.558
+            ERROR 18240 [nio-8085-exec-6]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/me.
+2025-08-27 14:32:53.128
+            ERROR 18240 [nio-8085-exec-9]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/me.
+2025-08-27 14:32:53.150
+            ERROR 18240 [nio-8085-exec-7]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/me.
+2025-08-27 14:37:54.124
+            ERROR 18240 [nio-8085-exec-1]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+2025-08-27 15:16:56.494
+            ERROR 18240 [nio-8085-exec-6]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:16:56.516
+            ERROR 18240 [nio-8085-exec-9]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:17:06.783
+            ERROR 18240 [nio-8085-exec-4]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:17:06.799
+            ERROR 18240 [nio-8085-exec-5]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:17:14.296
+            ERROR 18240 [nio-8085-exec-6]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:17:14.313
+            ERROR 18240 [io-8085-exec-10]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:30:10.855
+            ERROR 18240 [nio-8085-exec-8]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:30:10.880
+            ERROR 18240 [nio-8085-exec-1]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:32:02.938
+            ERROR 18240 [nio-8085-exec-9]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:32:02.956
+            ERROR 18240 [nio-8085-exec-2]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:32:10.670
+            ERROR 18240 [nio-8085-exec-7]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+2025-08-27 15:34:39.346
+            ERROR 18240 [io-8085-exec-10]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:34:39.365
+            ERROR 18240 [nio-8085-exec-4]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:35:03.500
+            ERROR 18240 [nio-8085-exec-9]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
+2025-08-27 15:35:03.518
+            ERROR 18240 [nio-8085-exec-3]
+            a.t.l.p.a.s.e.ApiExceptionAdvice         47: Unexpected internal server error. ex: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/profile.
